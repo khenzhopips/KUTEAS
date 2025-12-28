@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - KhenzhoPips EA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <img src="KhenzhoPips Logo.png" alt="Logo" class="nav-logo">
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="admin.html" class="active">Admin Panel</a>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Admin Panel</h1>
+            <p id="admin-status">Loading user data...</p>
+        </div>
+
+        <!-- ======================================================= -->
+        <!-- NEW CARD 1: MASTER CREDENTIAL MANAGEMENT -->
+        <!-- ======================================================= -->
+        <div class="card" style="grid-column: 1 / -1; margin-bottom: 20px;">
+            <h3>MT5 Master Credentials (For User Copying)</h3>
+            <p><strong>Current Username:</strong> <span id="current-username-el">Loading...</span></p>
+            <p><strong>Current Investor Password:</strong> <span id="current-password-el">Loading...</span></p>
+
+            <hr>
+
+            <h4>Update Master Credentials (Triggers Callable Function)</h4>
+            <!-- Input field IDs match the IDs used in admin.ts -->
+            <input type="text" id="account-id-input" placeholder="MT5 Account Number (e.g., 5919409)" value="5919409"
+                style="width: 250px; margin-bottom: 10px;">
+            <br>
+            <input type="text" id="mt5-username-input" placeholder="New MT5 Username (Display Name)"
+                style="width: 250px; margin-bottom: 10px;">
+            <br>
+            <input type="password" id="investor-password-input" placeholder="New Investor Password"
+                style="width: 250px; margin-bottom: 10px;">
+            <br>
+            <button id="update-creds-btn" class="btn btn-green">Update Credentials</button>
+            <p id="creds-status" style="margin-top: 10px;"></p>
+        </div>
+
+        <!-- ======================================================= -->
+        <!-- NEW CARD 2: LIVE PERFORMANCE DISPLAY -->
+        <!-- ======================================================= -->
+        <div class="card" style="grid-column: 1 / -1; margin-bottom: 20px;">
+            <h3>Live EA Performance Metrics</h3>
+            <p>Last Data Push: <span id="last-updated-el">Never</span></p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Total Profit/Loss</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>TOTAL P/L (All Time)</strong></td>
+                        <td id="total-profit-el">N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Forex P/L</td>
+                        <td id="forex-pl-el">N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Metals P/L</td>
+                        <td id="metals-pl-el">N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Crypto P/L</td>
+                        <td id="crypto-pl-el">N/A</td>
+                    </tr>
+                    <tr>
+                        <td>Synthetics P/L</td>
+                        <td id="synthetics-pl-el">N/A</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- ======================================================= -->
+        <!-- EXISTING CARD: FILE UPLOAD -->
+        <!-- ======================================================= -->
+        <div class="card" style="grid-column: 1 / -1;">
+            <h3>EA File Upload (New Version)</h3>
+            <p>Upload the new Expert Advisor file to Firebase Storage. This requires the latest file (e.g.,
+                `KhenzhoPips_EA_v3.2.ex5`).</p>
+            <input type="file" id="ea-file-input" accept=".ex5, .zip">
+            <button id="upload-btn" class="btn btn-blue" style="margin-top: 15px;">Upload & Make Available</button>
+            <p id="upload-status" style="margin-top: 10px;"></p>
+        </div>
+
+
+        <div class="card">
+            <h3>Manage Users</h3>
+            <table id="user-table">
+                <thead>
+                    <tr>
+                        <th>Email</th>
+                        <th>License Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body">
+                    <!-- User rows will be inserted here by script -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Firebase V9 COMPATIBILITY SCRIPTS -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-functions-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-storage-compat.js"></script>
+
+    <!-- Load compiled JS -->
+    <script src="js/common.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "ES6", // Modern JavaScript
+        "module": "ES6",
+        "outDir": "../js", // Place compiled JS in the js folder
+        "rootDir": ".",
+        "strict": true,
+        "esModuleInterop": true
+    }
+}

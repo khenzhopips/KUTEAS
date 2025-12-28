@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KhenzhoPips EA - Homepage</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- FIND THIS near the top of index.html and learn.html -->
+<nav class="navbar">
+  <img src="KhenzhoPips Logo.png" alt="Logo" class="nav-logo">
+  <div class="nav-links" id="nav-links-container">
+    <!-- Links will be injected by nav.js -->
+  </div>
+</nav>
+
+  <div class="page-container">
+    <div class="page-header">
+      <h1>An Intelligent Assistant for Optimized Trade Execution</h1>
+      <p>Choose the plan that's right for you and unlock your trading potential.</p>
+    </div>
+
+    <div class="card-container">
+      <!-- Product 1: Subscription -->
+      <div class="card">
+        <h3>Monthly Subscription</h3>
+        <p class="card-price">$20 <span style="font-size: 0.5em; color: var(--text-secondary);">/ month</span></p>
+        <ul>
+          <li>Full access to all EA features</li>
+          <li>Continuous software updates</li>
+          <li>Dedicated user support</li>
+          <li>Cancel anytime</li>
+        </ul>
+        <a href="https://your-paystack-subscription-link" class="btn btn-green">Subscribe Now</a>
+      </div>
+
+      <!-- Product 2: Lifetime -->
+      <div class="card">
+        <h3>Lifetime License</h3>
+        <p class="card-price">$100 <span style="font-size: 0.5em; color: var(--text-secondary);">/ one-time</span></p>
+        <ul>
+          <li><strong>Permanent license for one MT5 account</strong></li>
+          <li>Includes all future updates for free</li>
+          <li>Priority VIP support</li>
+          <li>The most cost-effective option</li>
+        </ul>
+        <a href="https://your-paystack-onetime-link" class="btn btn-gold">Buy Lifetime License</a>
+      </div>
+    </div>
+  </div>
+
+<!-- Add these at the bottom of index.html and learn.html -->
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+
+<!-- Load compiled JS -->
+<script src="js/common.js"></script>
+<script src="js/nav.js"></script>
+</body>
+
+</html>

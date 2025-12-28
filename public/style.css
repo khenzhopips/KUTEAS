@@ -1,0 +1,517 @@
+/* --- KhenzhoPips EA Website Style v2.2 --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --bg-dark: #0D1117;
+    --bg-card: #161B22;
+    --border-color: #30363D;
+    --text-primary: #E6EDF3;
+    --text-secondary: #ADBAC7;
+    --accent-green: #23D160;
+    --accent-gold: #FFC107
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-dark);
+    color: var(--text-primary)
+}
+
+.navbar {
+    background-color: rgba(13, 17, 23, .8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 8px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box
+}
+
+.nav-logo {
+    height: 35px
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color .3s
+}
+
+.nav-links a:hover {
+    color: var(--accent-gold)
+}
+
+.hero-section {
+    padding-top: 150px;
+    padding-bottom: 80px;
+    text-align: center;
+    position: relative;
+    background-color: var(--bg-dark);
+    border-bottom: 1px solid var(--border-color)
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(KhenzhoPips\ Backdrop.png);
+    background-size: cover;
+    background-position: center;
+    opacity: .1;
+    z-index: 1
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin: 0;
+    color: var(--text-primary)
+}
+
+.hero-section p {
+    font-size: 1.4em;
+    color: var(--text-secondary);
+    font-weight: 300
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column
+}
+
+.card-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: .8em;
+    font-weight: 600;
+    color: var(--bg-dark)
+}
+
+.badge-green {
+    background-color: var(--accent-green)
+}
+
+.badge-gold {
+    background-color: var(--accent-gold)
+}
+
+.card-title {
+    text-align: center;
+    font-size: 1.8em;
+    margin: 0 0 10px
+}
+
+.card-highlight {
+    color: var(--accent-green)
+}
+
+.card-highlight-gold {
+    color: var(--accent-gold)
+}
+
+.card-description {
+    color: var(--text-secondary);
+    text-align: center;
+    font-size: .95em;
+    margin-bottom: 25px
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+    flex-grow: 1
+}
+
+.card li {
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative
+}
+
+.card li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-green);
+    font-weight: 700
+}
+
+.card-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all .3s ease;
+    box-sizing: border-box
+}
+
+.button-green {
+    background-color: var(--accent-green);
+    color: var(--bg-dark)
+}
+
+.button-green:hover {
+    background-color: #1FAD56
+}
+
+.button-gold {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark)
+}
+
+.button-gold:hover {
+    background-color: #E6B300
+}
+
+.card-exclusive {
+    border: 2px solid var(--accent-gold)
+}
+
+.content-section {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px
+}
+
+.content-section h2 {
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px
+}
+
+input {
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: var(--bg-dark);
+    color: var(--text-primary)
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px
+}
+
+#signup-button,
+#login-button {
+    padding: 14px;
+    background: var(--accent-green);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .3s
+}
+
+#signup-button:hover,
+#login-button:hover {
+    background-color: #1FAD56
+}
+
+#signup-message,
+#login-message {
+    text-align: center;
+    font-weight: 700;
+    min-height: 20px
+}
+
+.success {
+    color: var(--accent-green)
+}
+
+.error {
+    color: #F85149
+}
+/* --- ADD these new styles for the dashboard page (can be at the end) --- */
+
+.dashboard-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 20px 40px 20px;
+    /* Add padding-top to account for fixed navbar */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.dashboard-header {
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 20px;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.dashboard-header p {
+    font-size: 1.2em;
+    color: var(--text-secondary);
+}
+
+.dashboard-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.dashboard-card h3 {
+    margin-top: 0;
+    color: var(--accent-gold);
+}
+
+
+/* --- REMOVE or COMMENT OUT this entire old .dashboard style block --- */
+/*
+.dashboard {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, .2);
+    padding: 15px 30px;
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box
+}
+*/
+
+.dashboard-welcome {
+    font-size: .9em
+}
+
+.dashboard-actions button {
+    margin-left: 15px;
+    background: 0 0;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .3s
+}
+
+.dashboard-actions button:hover {
+    background-color: var(--border-color);
+    color: var(--text-primary)
+}
+
+.dashboard-actions .logout-button {
+    border-color: #F85149;
+    color: #F85149
+}
+
+.dashboard-actions .logout-button:hover {
+    background-color: #F85149;
+    color: #fff
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, .8);
+    animation: fadeIn .3s
+}
+
+.modal-content {
+    background-color: var(--bg-card);
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    width: 80%;
+    max-width: 700px;
+    position: relative;
+    animation: slideIn .4s
+}
+
+.close-button {
+    color: var(--text-secondary);
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 28px;
+    font-weight: 700
+}
+
+.close-button:focus,
+.close-button:hover {
+    color: var(--text-primary);
+    text-decoration: none;
+    cursor: pointer
+}
+
+.disclaimer {
+    background-color: #2e2a1d;
+    border-left: 5px solid var(--accent-gold);
+    padding: 15px;
+    border-radius: 8px
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary)
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px
+}
+
+.social-links {
+    display: flex;
+    gap: 25px
+}
+
+.social-links a {
+    color: var(--text-secondary);
+    font-size: 1.5em;
+    transition: color .3s, transform .3s
+}
+
+.social-links a:hover {
+    color: var(--accent-gold);
+    transform: translateY(-3px)
+}
+
+.contact-info p {
+    margin: 0 0 5px;
+    color: var(--text-secondary)
+}
+
+.email-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600
+}
+
+.email-link:hover {
+    text-decoration: underline
+}
+
+.copyright {
+    font-size: .8em;
+    color: var(--text-secondary)
+}
+
+.firebaseui-card-content {
+    background-color: var(--bg-card);
+    color: var(--text-primary)
+}
+
+.firebaseui-card-header {
+    background-color: var(--bg-card) !important
+}
+
+.firebaseui-title {
+    color: var(--text-primary) !important
+}
+
+.firebaseui-input,
+.firebaseui-input-invalid {
+    background-color: var(--bg-dark) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important
+}
+
+.firebaseui-button {
+    background-color: var(--accent-green) !important;
+    color: var(--bg-dark) !important;
+    font-weight: 700 !important
+}
+
+.firebaseui-link {
+    color: var(--accent-gold) !important
+}
+
+.firebaseui-card-footer {
+    display: none !important
+}

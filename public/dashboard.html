@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - KhenzhoPips EA</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <img src="KhenzhoPips Logo.png" alt="Logo" class="nav-logo">
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="learn.html">Learn More</a>
+            <!-- Dashboard, Logout, Admin will be added here by dashboard.js -->
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Your Account Dashboard</h1>
+            <p>Welcome, <strong id="user-email-placeholder">loading...</strong></p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Membership Status</h3>
+            <p id="membership-status-placeholder">loading...</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>EA Download</h3>
+            <p>Your license is active. You can download the latest version of the EA here.</p>
+            <button id="download-button" class="card-button button-green">Download EA File</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Account Management</h3>
+            <p>Send a password reset link to your email.</p>
+            <button id="change-password-button" class="card-button">Change Password</button>
+        </div>
+    </div>
+
+    <footer>
+        <p class="copyright">&copy; 2025 KhenzhoPips. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-functions-compat.js"></script>
+    <!-- ONLY on admin page -->
+
+    <!-- Load compiled JS -->
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - KhenzhoPips EA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <img src="KhenzhoPips Logo.png" alt="Logo" class="nav-logo">
+        <div class="nav-links" id="nav-links">
+            <!-- Links will be added by script -->
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Your Dashboard</h1>
+            <p>Welcome, <strong id="user-email">...</strong></p>
+        </div>
+
+        <div class="notification-bar">
+            <strong>Update Available:</strong> Version 3.1 is now available for download with improved Whipsaw Filter
+            logic.
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Membership Status</h3>
+                <p id="license-status" style="font-size: 1.5em; font-weight: bold; color: var(--accent-gold);">
+                    Loading...</p>
+                <p>Based on your license, you have access to the following features.</p>
+            </div>
+            <div class="card">
+                <h3>EA Download</h3>
+                <p>Download the latest version of the Expert Advisor here.</p>
+                <button id="download-btn" class="btn btn-green" disabled>Download EA</button>
+            </div>
+            <div class="card">
+                <h3>Account Management</h3>
+                <p>Send a password reset link to your email.</p>
+                <button id="reset-password-btn" class="btn">Reset Password</button>
+            </div>
+            <div class="card">
+                <h3>Logout</h3>
+                <p>You can sign out of your account here.</p>
+                <button id="logout-btn" class="btn btn-red">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-functions-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-storage-compat.js"></script>
+
+    <!-- Load compiled JS -->
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
